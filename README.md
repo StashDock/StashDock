@@ -28,6 +28,10 @@
   <a href="https://github.com/StashDock/StashDock/issues">Feedback</a>
 </p>
 
+<p align="center">
+  <a href="https://betterlaunch.app/p/stashdock" target="_blank" rel="noopener noreferrer"><img src="https://betterlaunch.app/api/badges/stashdock?kind=weekly&amp;theme=light&amp;v=4" alt="BetterLaunch #2 of the week" width="196" height="72" /></a>
+</p>
+
 [![StashDock website](assets/readme/website.jpg)](https://stashdock.app)
 
 ## Keep useful context within reach

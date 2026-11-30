@@ -28,6 +28,10 @@
   <a href="https://github.com/StashDock/StashDock/issues">反馈</a>
 </p>
 
+<p align="center">
+  <a href="https://betterlaunch.app/p/stashdock" target="_blank" rel="noopener noreferrer"><img src="https://betterlaunch.app/api/badges/stashdock?kind=weekly&amp;theme=light&amp;v=4" alt="BetterLaunch 周榜第 2 名" width="196" height="72" /></a>
+</p>
+
 [![StashDock 官网](assets/readme/website.jpg)](https://stashdock.app)
 
 ## 让有用的上下文，随时找得到、用得上
