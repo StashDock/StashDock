@@ -143,3 +143,12 @@ StashDock is licensed under GNU AGPL v3.
 
 [GNU AGPL v3 license](LICENSE) · [Licensing details](LICENSING.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) ·
 [Privacy](https://stashdock.app/privacy)
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=stashdock%2Fstashdock&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=StashDock/StashDock&amp;type=date&amp;legend=top-left&amp;theme=dark" />
+    <img alt="StashDock Star History" src="https://api.star-history.com/chart?repos=StashDock/StashDock&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>
