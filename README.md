@@ -141,6 +141,10 @@ Shared interface and library logic are reused across the desktop app and AI
 plugin. Platform-specific adapters handle native application behavior, AI-host
 communication and browser integration.
 
+## Contributing
+
+Repository guidance for coding agents and contributors is in [AGENTS.md](AGENTS.md).
+
 ## License
 
 StashDock is licensed under GNU AGPL v3.

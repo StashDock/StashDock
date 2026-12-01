@@ -8,7 +8,7 @@
 import { execFileSync } from 'node:child_process';
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
-import { privateSourcePath, rootFiles, sourceRoots } from './verify-public-source.mjs';
+import { privateSourcePath, publicAgentGuide, rootFiles, sourceRoots } from './verify-public-source.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const [target, ...flags] = process.argv.slice(2);
@@ -25,7 +25,9 @@ for (const path of files) {
   mkdirSync(dirname(join(publicRoot, path)), { recursive: true });
   copyFileSync(join(root, path), join(publicRoot, path));
 }
-const exported = new Set(files);
+// Never copy the development tree's root AGENTS.md to the public repository.
+copyFileSync(join(root, publicAgentGuide), join(publicRoot, 'AGENTS.md'));
+const exported = new Set([...files, 'AGENTS.md']);
 const stale = git(publicRoot, 'ls-files', '-z').split('\0').filter(Boolean).filter(path => !exported.has(path));
 if (stale.length && flags.includes('--prune')) execFileSync('git', ['-C', publicRoot, 'rm', '-q', '--', ...stale]);
 console.log(JSON.stringify({ exported: files.length, sourceCommit: git(root, 'rev-parse', 'HEAD').trim(), notPublicSource: stale, pruned: flags.includes('--prune') }, null, 2));
