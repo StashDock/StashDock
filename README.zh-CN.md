@@ -127,3 +127,12 @@ StashDock 以 GNU AGPL v3 协议开源。
 
 [GNU AGPL v3 许可证](LICENSE) · [许可说明](LICENSING.md) · [第三方软件声明](THIRD_PARTY_NOTICES.md) ·
 [隐私政策](https://stashdock.app/privacy)
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=stashdock%2Fstashdock&amp;type=date&amp;legend=top-left&amp;logscale=true">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=StashDock/StashDock&amp;type=date&amp;legend=top-left&amp;logscale=true&amp;theme=dark" />
+    <img alt="StashDock Star History (log scale)" src="https://api.star-history.com/svg?repos=StashDock/StashDock&amp;type=date&amp;legend=top-left&amp;logscale=true" />
+  </picture>
+</a>
